@@ -1,13 +1,17 @@
 # Astro Brand Starter
 
-A minimal, bilingual Astro foundation for a business, product, or public source of truth. It ships static HTML, a token-driven design system, strong image defaults, and current SEO/AEO fundamentals without a client framework.
+A minimal Astro starter for a business or product website in English and Swedish.
+
+- For anyone who wants a fast, static brand site they can make their own by editing a few files.
+- Ships static HTML with no client framework.
+- Includes design tokens for colors and type, responsive image defaults, and SEO basics (canonical URLs, sitemap, structured data, `llms.txt` for AI search tools).
 
 ## Requirements
 
 - Node.js 24 LTS
 - pnpm 10
 
-## Start
+## Quick start
 
 ```sh
 pnpm install
@@ -81,3 +85,10 @@ The included Pages workflow calculates the repository subpath automatically. In 
 | `pnpm build`    | Build production output         |
 | `pnpm format`   | Format supported files          |
 | `pnpm validate` | Run all required local checks   |
+
+## Docs
+
+- [Image contract](docs/images.md)
+- [Glossary](docs/glossary.md)
+- [Tribal knowledge](docs/tribal-knowledge.md)
+- [Decision records](docs/decisions/README.md)
